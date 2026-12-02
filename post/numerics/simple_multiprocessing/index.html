@@ -29,7 +29,7 @@ t_sing = @elapsed loop_compute.(mat)
 Try to run this simple script using">
 <meta name="author" content="Francesco Lorenzi">
 <link rel="canonical" href="https://lorenzifrancesco.github.io/post/numerics/simple_multiprocessing/">
-<link crossorigin="anonymous" href="/assets/css/stylesheet.290b82bbaedf7168ce56fe6a40722ac7e143452baa14c3a4fe9a21d23e0364d3.css" integrity="sha256-KQuCu67fcWjOVv5qQHIqx&#43;FDRSuqFMOk/poh0j4DZNM=" rel="preload stylesheet" as="style">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.b93b42b5c244a2c0b45b7899111644549634fc125563e4ee6d5ffedd0252b931.css" integrity="sha256-uTtCtcJEosC0W3iZERZEVJY0/BJVY&#43;TubV/&#43;3QJSuTE=" rel="preload stylesheet" as="style">
 <link rel="icon" href="https://lorenzifrancesco.github.io/fava.png">
 <link rel="icon" type="image/png" sizes="16x16" href="https://lorenzifrancesco.github.io/fava.png">
 <link rel="icon" type="image/png" sizes="32x32" href="https://lorenzifrancesco.github.io/fava.png">
@@ -86,11 +86,14 @@ t_sing = @elapsed loop_compute.(mat)
 @info @sprintf(&#34;Speeup ratio: %4444&#34;, t_sing/t_pmap)
 Try to run this simple script using" />
 <meta property="og:type" content="article" />
-<meta property="og:url" content="https://lorenzifrancesco.github.io/post/numerics/simple_multiprocessing/" /><meta property="article:section" content="post" />
+<meta property="og:url" content="https://lorenzifrancesco.github.io/post/numerics/simple_multiprocessing/" />
+<meta property="og:image" content="https://lorenzifrancesco.github.io/images/profile.jpg" />
+<meta property="article:section" content="post" />
 <meta property="article:published_time" content="2024-03-27T10:28:58+01:00" />
 <meta property="article:modified_time" content="2024-03-27T10:28:58+01:00" />
 
-<meta name="twitter:card" content="summary"/>
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://lorenzifrancesco.github.io/images/profile.jpg" />
 <meta name="twitter:title" content="Simple Multiprocessing in Julia"/>
 <meta name="twitter:description" content="In this short post, we analyze the computation of a two-variable function on a grid, that is a common task for exploring physical properties of systems through phase diagrams, and similar
 using Distributed, Printf
@@ -147,7 +150,7 @@ Try to run this simple script using"/>
   "articleBody": "In this short post, we analyze the computation of a two-variable function on a grid, that is a common task for exploring physical properties of systems through phase diagrams, and similar\nusing Distributed, Printf @info @sprintf(\"Number of workers: %d\", nprocs()) @everywhere function loop_compute(x) for i in 1:100000000 x += sin(x) end return x end t0 = @elapsed loop_compute(1.0) @info @sprintf(\"Single eval time [s]: %4.3e\", t0) mat = rand(10, 10) t_pmap = @elapsed pmap(loop_compute, mat) @info @sprintf(\"pmap eval time [s] : %4.3e\", t_pmap) t_sing = @elapsed loop_compute.(mat) @info @sprintf(\"serial eval time [s] : %4.3e\", t_sing) @info @sprintf(\"Speeup ratio: %4444\", t_sing/t_pmap) Try to run this simple script using\njulia -p 4 script.jl And check the speedup of the parallelized code. Keep also an eye on memory allocation.\n",
   "wordCount" : "125",
   "inLanguage": "en",
-  "datePublished": "2024-03-27T10:28:58+01:00",
+  "image": "https://lorenzifrancesco.github.io/images/profile.jpg","datePublished": "2024-03-27T10:28:58+01:00",
   "dateModified": "2024-03-27T10:28:58+01:00",
   "author":{
     "@type": "Person",
@@ -158,7 +161,7 @@ Try to run this simple script using"/>
     "@id": "https://lorenzifrancesco.github.io/post/numerics/simple_multiprocessing/"
   },
   "publisher": {
-    "@type": "Organization",
+    "@type": "Person",
     "name": "Francesco Lorenzi",
     "logo": {
       "@type": "ImageObject",
@@ -180,7 +183,7 @@ Try to run this simple script using"/>
         </div>
         <ul id="menu">
             <li>
-                <a href="https://lorenzifrancesco.github.io/" title="Home">
+                <a href="https://lorenzifrancesco.github.io/" title="Francesco Lorenzi | Theoretical Physicist">
                     <span>Home</span>
                 </a>
             </li>

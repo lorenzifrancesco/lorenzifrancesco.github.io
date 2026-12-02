@@ -1,10 +1,15 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>Francesco Lorenzi</title>
+    <title>Francesco Lorenzi | Theoretical Physicist on Francesco Lorenzi</title>
     <link>https://lorenzifrancesco.github.io/</link>
-    <description>Recent content on Francesco Lorenzi</description>
-    <generator>Hugo -- 0.165.0</generator>
+    <description>Recent content in Francesco Lorenzi | Theoretical Physicist on Francesco Lorenzi</description>
+    <image>
+      <title>Francesco Lorenzi</title>
+      <url>https://lorenzifrancesco.github.io/images/profile.jpg</url>
+      <link>https://lorenzifrancesco.github.io/images/profile.jpg</link>
+    </image>
+    <generator>Hugo -- 0.167.0</generator>
     <language>en-us</language>
     <lastBuildDate>Tue, 25 Aug 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://lorenzifrancesco.github.io/index.xml" rel="self" type="application/rss+xml" />
@@ -30,91 +35,21 @@
       <link>https://lorenzifrancesco.github.io/bio/</link>
       <pubDate>Mon, 29 Jun 2026 00:00:00 +0000</pubDate>
       <guid>https://lorenzifrancesco.github.io/bio/</guid>
-      <description>&lt;div class=&#34;profile-block&#34;&gt;
-  &lt;div class=&#34;profile-copy&#34;&gt;
-    &lt;h3&gt;Francesco Lorenzi&lt;/h3&gt;
-    &lt;p&gt;Ph.D. in Physics&lt;br&gt;
-    University of Padova&lt;/p&gt;
-    &lt;ul&gt;
-      &lt;li&gt;Padova, Italy&lt;/li&gt;
-      &lt;li&gt;&lt;a href=&#34;mailto:francesco.lorenzi98@gmail.com&#34;&gt;Email&lt;/a&gt;&lt;/li&gt;
-      &lt;li&gt;&lt;a href=&#34;https://github.com/lorenzifrancesco&#34;&gt;GitHub&lt;/a&gt;&lt;/li&gt;
-      &lt;li&gt;&lt;a href=&#34;https://scholar.google.it/citations?user=zZfA3VcAAAAJ&amp;hl=en&amp;oi=ao&#34;&gt;Google Scholar&lt;/a&gt;&lt;/li&gt;
-      &lt;li&gt;&lt;a href=&#34;https://lorenzifrancesco.github.io/docs/academic_cv_lorenzi.pdf&#34;&gt;CV&lt;/a&gt;, November 2026&lt;/li&gt;
-    &lt;/ul&gt;
-  &lt;/div&gt;
-  &lt;img src=&#34;https://lorenzifrancesco.github.io/images/email.jpg&#34; alt=&#34;Francesco Lorenzi&#34; class=&#34;profile-photo&#34;&gt;
-&lt;/div&gt;
-&lt;p&gt;I did my Ph.D. in Physics, completed in March 2026. During the Ph.D. I worked on matter-wave solitons, nonlinear phenomena in Bose-Einstein condensates such as Josephson oscillations, and quantum scattering theory for ultracold atomic collisions.&lt;/p&gt;
-&lt;h3 id=&#34;academic-experience-and-education&#34;&gt;Academic experience and education&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Postdoctoral researcher&lt;/strong&gt;, Department of Information Engineering, University of Padova, October 2025 – September 2026. Work on photonics, electromagnetics, nonlinear wave propagation, and realistic simulations for optical communications.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Ph.D. in Physics&lt;/strong&gt;, University of Padova, completed in March 2026. Thesis: &lt;em&gt;Nonlinear physics of ultracold quantum gases and optical fields in media&lt;/em&gt;.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;M.Sc. thesis&lt;/strong&gt;, &lt;em&gt;Nonlinear noise in WDM systems: study of classical and quantum channel interaction and capacity&lt;/em&gt;, September 2022. &lt;a href=&#34;https://lorenzifrancesco.github.io/docs/Lorenzi_NLIN_BW.pdf&#34;&gt;PDF&lt;/a&gt;.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;B.Sc. thesis&lt;/strong&gt;, &lt;em&gt;Dispersione cromatica e non linearità in fibra ottica, un&amp;rsquo;analisi simulativa&lt;/em&gt;. &lt;a href=&#34;https://lorenzifrancesco.github.io/docs/tesina.pdf&#34;&gt;PDF&lt;/a&gt;.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3 id=&#34;other-interests&#34;&gt;Other interests&lt;/h3&gt;
-&lt;p&gt;My personal interests include mathematics, especially analysis and geometry, philosophy of science, RF and microwave electronics, and music.&lt;/p&gt;</description>
+      <description>Academic biography of Francesco Lorenzi, physicist: Ph.D. in Physics at the University of Padova, postdoctoral research in photonics and nonlinear optics, CV.</description>
     </item>
     <item>
       <title>Research</title>
       <link>https://lorenzifrancesco.github.io/research/</link>
       <pubDate>Mon, 29 Jun 2026 00:00:00 +0000</pubDate>
       <guid>https://lorenzifrancesco.github.io/research/</guid>
-      <description>&lt;h3 id=&#34;photonics-and-electromagnetics&#34;&gt;Photonics and electromagnetics&lt;/h3&gt;
-&lt;p&gt;I study light propagation with tools borrowed from quantum mechanics and field theory. My work in this direction includes material and structural slow light, nonlinear effects in waveguides, geometric algebra for classical electrodynamics, and optical solitons.&lt;/p&gt;
-&lt;figure class=&#34;research-figure research-figure--narrow&#34;&gt;
-  &lt;img src=&#34;https://lorenzifrancesco.github.io/images/research/fiber-soliton-radial-profile.png&#34; alt=&#34;Radial profiles of higher-order nonlinear optical-fiber soliton modes&#34;&gt;
-  &lt;figcaption&gt;Higher-order fiber-soliton profiles. From [4].&lt;/figcaption&gt;
-&lt;/figure&gt;
-&lt;p&gt;Some relevant publications:&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;&lt;strong&gt;FL&lt;/strong&gt; and L. Salasnich, &lt;em&gt;Dimensional reduction for optical beams with thermal nonlocal nonlinearity&lt;/em&gt;, &lt;a class=&#34;publication-link&#34; href=&#34;https://doi.org/10.15302/frontphys.2026.102203&#34;&gt;Frontiers of Physics &lt;strong&gt;21&lt;/strong&gt;, 102203 (2026)&lt;/a&gt;.&lt;/li&gt;
-&lt;/ol&gt;
-&lt;!-- &lt;span class=&#34;article-note&#34;&gt;A reduced model keeps the essential nonlocal nonlinear beam physics.&lt;/span&gt; --&gt;
-&lt;ol start=&#34;2&#34;&gt;
-&lt;li&gt;&lt;strong&gt;FL&lt;/strong&gt;, M. G. Pelizzo, and L. Salasnich, &lt;em&gt;Variational treatment of the electromagnetic field in an optical cavity with a moving mirror&lt;/em&gt;, &lt;a class=&#34;publication-link&#34; href=&#34;https://doi.org/10.1088/2515-7647/ae271c&#34;&gt;Journal of Physics: Photonics &lt;strong&gt;8&lt;/strong&gt;, 015023 (2026)&lt;/a&gt;.&lt;/li&gt;
-&lt;/ol&gt;
-&lt;!-- &lt;span class=&#34;article-note&#34;&gt;A Lagrangian description gives the coupled field-mirror dynamics.&lt;/span&gt; --&gt;
-&lt;ol start=&#34;3&#34;&gt;
-&lt;li&gt;&lt;strong&gt;FL&lt;/strong&gt;, L. Salasnich, and M. G. Pelizzo, &lt;em&gt;Optical cavity in the relativistic regime for laser propulsion&lt;/em&gt;, &lt;a class=&#34;publication-link&#34; href=&#34;https://doi.org/10.1103/pkn5-9mb4&#34;&gt;Physical Review Applied &lt;strong&gt;24&lt;/strong&gt;, 034033 (2025)&lt;/a&gt;.&lt;/li&gt;
-&lt;/ol&gt;
-&lt;!-- &lt;span class=&#34;article-note&#34;&gt;Photon recycling can enhance radiation pressure on a relativistic lightsail.&lt;/span&gt; --&gt;
-&lt;ol start=&#34;4&#34;&gt;
-&lt;li&gt;&lt;strong&gt;FL&lt;/strong&gt; and L. Salasnich, &lt;em&gt;Variational approach to multimode nonlinear optical fibers&lt;/em&gt;, &lt;a class=&#34;publication-link&#34; href=&#34;https://doi.org/10.1515/nanoph-2024-0591&#34;&gt;Nanophotonics &lt;strong&gt;14&lt;/strong&gt;, 805-813 (2025)&lt;/a&gt;.&lt;/li&gt;
-&lt;/ol&gt;
-&lt;!-- &lt;span class=&#34;article-note&#34;&gt;Higher-order modes get an effective one-dimensional soliton model.&lt;/span&gt; --&gt;
-&lt;h3 id=&#34;optical-communications-and-simulations&#34;&gt;Optical communications and simulations&lt;/h3&gt;
-&lt;p&gt;I develop implementation-level numerical models for high-throughput optical communications. I focus in particular on realistic noise estimation in systems where classical channels coexist with QKD channels.&lt;/p&gt;</description>
+      <description>Research and publications of physicist Francesco Lorenzi: photonics and electromagnetics, nonlinear optics and solitons, optical communications, ultracold quantum gases.</description>
     </item>
     <item>
       <title>Talks and seminars</title>
       <link>https://lorenzifrancesco.github.io/talks/</link>
       <pubDate>Mon, 29 Jun 2026 00:00:00 +0000</pubDate>
       <guid>https://lorenzifrancesco.github.io/talks/</guid>
-      <description>&lt;h3 id=&#34;presentations-at-conferences-and-workshops&#34;&gt;Presentations at conferences and workshops&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href=&#34;https://lorenzifrancesco.github.io/docs/rinem2026-slow-light.pdf&#34;&gt;RiNEm 2026&lt;/a&gt;, XXVI Riunione Nazionale di Elettromagnetismo, L&amp;rsquo;Aquila, Italy, 6-9 September 2026, presentation on &lt;em&gt;Beer-Lambert absorption enhancement in structural and material slow light&lt;/em&gt;.&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;https://lorenzifrancesco.github.io/docs/rinem2026-nonlocal.pdf&#34;&gt;RiNEm 2026&lt;/a&gt;, XXVI Riunione Nazionale di Elettromagnetismo, L&amp;rsquo;Aquila, Italy, 6-9 September 2026, presentation on &lt;em&gt;Dimensional reduction for paraxial beams with thermally mediated nonlocal nonlinearity&lt;/em&gt;.&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;https://lorenzifrancesco.github.io/docs/icop2026.pdf&#34;&gt;ICOP2026&lt;/a&gt;, Italian Conference of Optics and Photonics, L&amp;rsquo;Aquila, Italy, 15-17 June 2026, presentation on &lt;em&gt;Fast estimation of nonlinear interference noise in distributed Raman-amplified few-mode fiber links&lt;/em&gt;.&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;https://lorenzifrancesco.github.io/docs/poster_QTech2.pdf&#34;&gt;QSnow-QTech 2026&lt;/a&gt;, QSnow-QTech workshop, January 2026, poster.&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;https://lorenzifrancesco.github.io/docs/badHonnef2025.pdf&#34;&gt;Bad Honnef 2025&lt;/a&gt;, Bad Honnef physics school on Ultracold Quantum Matter, August 2025, &lt;a href=&#34;https://lorenzifrancesco.github.io/docs/badHonnefposter.pdf&#34;&gt;poster&lt;/a&gt; and flash presentation.&lt;/li&gt;
-&lt;li&gt;Atomtronics 2024, Benasque, Spain, May 2024, poster on quantum fluctuations in atomic Josephson junctions, co-presented with A. Bardin.&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;https://lorenzifrancesco.github.io/docs/CAPS.pdf&#34;&gt;CAPS24&lt;/a&gt;, Cold Atom Workshop, Barcelona, January 2024, poster.&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;https://lorenzifrancesco.github.io/docs/cmd30.pdf&#34;&gt;CMD30/FisMat2023&lt;/a&gt;, Milan, September 2023.&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;https://lorenzifrancesco.github.io/docs/ecoc.pdf&#34;&gt;ECOC22&lt;/a&gt;, European Conference on Optical Communications, Basel, September 2022.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;h3 id=&#34;seminars&#34;&gt;Seminars&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;a href=&#34;https://lorenzifrancesco.github.io/docs/peg-presentation-atoms.pdf&#34;&gt;&lt;em&gt;Atomic physics from an electromagnetics point of view: an appetizer&lt;/em&gt;&lt;/a&gt;, PEG group meeting, Department of Information Engineering, University of Padova, 30 September 2026.&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;https://lorenzifrancesco.github.io/docs/peg-presentation.pdf&#34;&gt;&lt;em&gt;A couple of algorithms for numerical optics: Gerchberg-Saxton phase retrieval and &amp;ldquo;Fast&amp;rdquo; Hankel transform&lt;/em&gt;&lt;/a&gt;, PEG group meeting, Department of Information Engineering, University of Padova, March 2026.&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;https://lorenzifrancesco.github.io/docs/phd-defense-presentation.pdf&#34;&gt;&lt;em&gt;Nonlinear physics of ultracold quantum gases and optical fields in media&lt;/em&gt;&lt;/a&gt;, Ph.D. thesis defense, University of Padova, 25 March 2026.&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;https://lorenzifrancesco.github.io/docs/bqmc.pdf&#34;&gt;&lt;em&gt;Matter-wave soliton dynamics @ BQMC&lt;/em&gt;&lt;/a&gt;, October 2023.&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;https://lorenzifrancesco.github.io/docs/RG1_mixtures_Lorenzi.pdf&#34;&gt;&lt;em&gt;Study of the lambda and phase separation transitions in 3He-4He mixtures&lt;/em&gt;&lt;/a&gt;, Ph.D. course &lt;em&gt;Renormalization Group in Statistical Mechanics&lt;/em&gt;, October 2023.&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;https://lorenzifrancesco.github.io/docs/RG2_scaling_Lorenzi.pdf&#34;&gt;&lt;em&gt;Renormalization group study of first-order phase transitions: scaling properties and finite-size effects&lt;/em&gt;&lt;/a&gt;, Ph.D. course &lt;em&gt;Renormalization Group in Statistical Mechanics&lt;/em&gt;, October 2023.&lt;/li&gt;
-&lt;li&gt;&lt;a href=&#34;https://lorenzifrancesco.github.io/docs/scattering.pdf&#34;&gt;&lt;em&gt;Scattering theory&lt;/em&gt;&lt;/a&gt;, Ph.D. course &lt;em&gt;Quantum physics with atoms and ions&lt;/em&gt;, April 2023.&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;Within the &lt;a href=&#34;https://fnip.dfa.unipd.it&#34;&gt;FNIP initiative&lt;/a&gt;, I co-organized the seminar &lt;em&gt;Open source tools for classical and quantum optics&lt;/em&gt; in October 2025 and the FNIPday 2026 in March 2026.&lt;/p&gt;</description>
+      <description>Conference talks, posters and seminars by physicist Francesco Lorenzi, with slides in PDF.</description>
     </item>
     <item>
       <title>Poisson-Boltzmann equation</title>
@@ -153,7 +88,7 @@ Aha! A nice nonlinear equation! How to solve it? We can use perturbation methods
       <link>https://lorenzifrancesco.github.io/posts/</link>
       <pubDate>Sat, 24 Aug 2024 00:00:00 +0000</pubDate>
       <guid>https://lorenzifrancesco.github.io/posts/</guid>
-      <description>&lt;p&gt;Here I collect my notes, ordered from newest to oldest.&lt;/p&gt;</description>
+      <description>Physics notes and derivations by Francesco Lorenzi on quantum and classical physics, mathematics and numerical methods.</description>
     </item>
     <item>
       <title>Posts Overview</title>

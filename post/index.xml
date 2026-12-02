@@ -4,7 +4,12 @@
     <title>Posts on Francesco Lorenzi</title>
     <link>https://lorenzifrancesco.github.io/post/</link>
     <description>Recent content in Posts on Francesco Lorenzi</description>
-    <generator>Hugo -- 0.165.0</generator>
+    <image>
+      <title>Francesco Lorenzi</title>
+      <url>https://lorenzifrancesco.github.io/images/profile.jpg</url>
+      <link>https://lorenzifrancesco.github.io/images/profile.jpg</link>
+    </image>
+    <generator>Hugo -- 0.167.0</generator>
     <language>en-us</language>
     <lastBuildDate>Tue, 25 Aug 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://lorenzifrancesco.github.io/post/index.xml" rel="self" type="application/rss+xml" />
